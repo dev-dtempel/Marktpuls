@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Marktpuls · Marktübersicht</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#uebersicht"><img src="/logo.svg" alt="" width="38" height="38">Marktpuls</a>
+      <nav aria-label="Hauptnavigation" id="nav"></nav>
+      <div class="tools">
+        <label class="search"><svg aria-hidden="true"><use href="/symbols.svg#Search"/></svg>
+          <input type="search" placeholder="Meldungen, Termine" id="search" aria-label="Meldungen und Termine suchen"><kbd>/</kbd>
+        </label>
+        <button id="theme" class="icon" aria-label="Darstellung wechseln"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="heading"></div>
+    <div id="error" role="status"></div>
+    <div id="content" aria-busy="true"><div class="loading">Marktdaten und Nachrichten werden geladen …</div></div>
+  </main>
+  <footer class="wrap"><span>Marktpuls · Alle Zeiten in Europe/Berlin</span><a href="#quellen">Datenquellen &amp; Hinweise</a></footer>
+  <dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status"></div>
+</body></html>

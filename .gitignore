@@ -1,0 +1,14 @@
+node_modules/
+.cache/
+.probe/
+.env*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.log
+coverage/
+playwright-report/
+.DS_Store
+Thumbs.db
+test-results/
